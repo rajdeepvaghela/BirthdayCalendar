@@ -6,7 +6,7 @@ birthdays from a Facebook account and lets you wish friends and family in a sing
 Live site: <https://rajdeepvaghela.github.io/BirthdayCalendar/>
 
 <p align="center">
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/DarkAspect1/Nudge-Edge">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/rajdeepvaghela/BirthdayCalendar">
     <img src="assets/ObtainiumBadge.png" alt="Get it on Obtainium" width="164" height="56">
   </a>
 </p>
@@ -39,7 +39,7 @@ so publishing a new release updates the site with no code change.
 The Obtainium badge links to:
 
 ```
-https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/DarkAspect1/Nudge-Edge
+https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/rajdeepvaghela/BirthdayCalendar
 ```
 
 That URL opens the Obtainium add-app screen for the linked repository.

@@ -299,15 +299,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-download .btn-lg { height: var(--dl-h); padding-block: 0; }
 .hero-download .obtainium-badge a {
   display: block; height: var(--dl-h);
-  border-radius: 999px;
-  transition: transform .22s var(--ease), box-shadow .22s var(--ease), filter .22s var(--ease);
 }
-.hero-download .obtainium-badge a:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 34px rgba(1, 87, 155, .5);
-  filter: brightness(1.06);
-}
-.hero-download .obtainium-badge a:active { transform: translateY(1px) scale(.99); }
 .hero-download .obtainium-badge img { width: auto; height: 100%; max-width: none; }
 
 .hero-facts {
@@ -539,7 +531,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .download .lede { margin-bottom: 2rem; }
 .download-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
 .obtainium-badge { margin: 1.5rem 0 0; text-align: center; }
-.obtainium-badge a { display: inline-block; }
+.obtainium-badge a {
+  display: inline-block;
+  border-radius: 999px;
+  transition: transform .22s var(--ease), box-shadow .22s var(--ease), filter .22s var(--ease);
+}
+.obtainium-badge a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(1, 87, 155, .5);
+  filter: brightness(1.06);
+}
+.obtainium-badge a:active { transform: translateY(1px) scale(.99); }
 .obtainium-badge img { width: 164px; height: auto; max-width: 100%; }
 .download-note { margin: 1rem 0 0; color: var(--text-mute); font-size: .9rem; }
 .download-note a { color: var(--brand-300); }
