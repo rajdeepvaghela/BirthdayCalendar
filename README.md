@@ -5,6 +5,12 @@ birthdays from a Facebook account and lets you wish friends and family in a sing
 
 Live site: <https://rajdeepvaghela.github.io/BirthdayCalendar/>
 
+<p align="center">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/DarkAspect1/Nudge-Edge">
+    <img src="assets/ObtainiumBadge.png" alt="Get it on Obtainium" width="164" height="56">
+  </a>
+</p>
+
 ## Stack
 
 Plain HTML, CSS and vanilla JavaScript — no build step, no dependencies.
@@ -14,6 +20,7 @@ GitHub Actions publishes the repository root to GitHub Pages.
 index.html                 # single page
 assets/css/styles.css      # design tokens, layout, components
 assets/js/main.js          # theme, menu, tabs, lightbox, scroll-spy, confetti
+assets/ObtainiumBadge.png  # Obtainium download badge
 assets/img/                # app icon, screenshots, Wear OS tiles
 ```
 
@@ -28,6 +35,14 @@ https://github.com/rajdeepvaghela/BirthdayCalendar/releases/latest/download/birt
 
 `releases/latest/download/<asset>` always resolves to the newest published release,
 so publishing a new release updates the site with no code change.
+
+The Obtainium badge links to:
+
+```
+https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/DarkAspect1/Nudge-Edge
+```
+
+That URL opens the Obtainium add-app screen for the linked repository.
 
 > **Release requirement:** every release must contain assets named exactly
 > `birthday-calendar.apk` and `birthday-calendar-wearable.apk`. If you publish
